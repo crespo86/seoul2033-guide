@@ -1,0 +1,6 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.1.1",
+  "apkUrl": "https://github.com/crespo86/seoul2033-guide/releases/download/v1.1.1/Seoul2033GuideOverlay-debug.apk",
+  "releaseNotes": "v1.1.1: 갤럭시 S24 정적 게임 화면 OCR 프레임 캡처 오류 수정 + 공략 DB v7(193개 항목) 내장"
+}
